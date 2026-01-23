@@ -1,0 +1,405 @@
+Year,Company,StreetAddress,City,State,Dir-Section,UniqueIndex
+1930,Abend Saml,672 Larkin,San Francisco,California,Printers,1930_0_1_1
+1930,Abrams Monto,3447 Mission,San Francisco,California,Printers,1930_0_2_2
+1930,Adams G I,440 Sansome,San Francisco,California,Printers,1930_0_3_3
+1930,Advertisers Printing Co,836 Montgomery,San Francisco,California,Printers,1930_0_4_4
+1930,Allen J C,660 Chenery,San Francisco,California,Printers,1930_0_5_5
+1930,Althof & Bahls,603 Battery,San Francisco,California,Printers,1930_0_6_6
+1930,American Bank Check Co,425 Brannan,San Francisco,California,Printers,1930_0_7_7
+1930,Ames D B,55 Stevenson,San Francisco,California,Printers,1930_0_8_8
+1930,Andrews W H,1980 Union,San Francisco,California,Printers,1930_0_9_9
+1930,Arrow Printing Co,461 Bush,San Francisco,California,Printers,1930_0_10_10
+1930,Ashbury Heights Advance Inc,1672 Haight,San Francisco,California,Printers,1930_0_11_11
+1930,Atlas Press,132 Hyde,San Francisco,California,Printers,1930_0_12_12
+1930,Atthowe & Co,344 Front,San Francisco,California,Printers,1930_0_13_13
+1930,Badescu J V,1063 Mission,San Francisco,California,Printers,1930_0_14_14
+1930,Banco Corp Ltd,836 Montgomery,San Francisco,California,Printers,1930_0_15_4
+1930,Bankers Printing Co,836 Montgomery,San Francisco,California,Printers,1930_0_16_4
+1930,Bardell J C,330 Jackson,San Francisco,California,Printers,1930_0_17_15
+1930,Barnes Merritt,1584 Church,San Francisco,California,Printers,1930_0_18_16
+1930,Barnett B J,2473 Sacramento,San Francisco,California,Printers,1930_0_19_17
+1930,Barry J H Co,1122 Mission,San Francisco,California,Printers,1930_0_20_18
+1930,Baumann A J,268 Market,San Francisco,California,Printers,1930_0_21_19
+1930,Beardsley J H,1820 Clement,San Francisco,California,Printers,1930_0_22_20
+1930,Beatty T H,447 Sansome,San Francisco,California,Printers,1930_0_23_21
+1930,Beaver Printing Co,500 Howard,San Francisco,California,Printers,1930_0_24_22
+1930,Beck-Gerlach Printing Co,548 Commercial,San Francisco,California,Printers,1930_0_25_23
+1930,Ben Franklin Press,140 2d,San Francisco,California,Printers,1930_0_26_24
+1930,Benham Printing Co,38 Davis,San Francisco,California,Printers,1930_0_27_25
+1930,Berreyesa Printing Co,523 Clay,San Francisco,California,Printers,1930_0_28_26
+1930,Berta F S,735 Gough,San Francisco,California,Printers,1930_0_29_27
+1930,Blanchard Press Inc,222 Golden Gate av,San Francisco,California,Printers,1930_0_30_28
+1930,Blum Wm,966 Market,San Francisco,California,Printers,1930_0_31_29
+1930,Bondono Frank,1509 Divisadero,San Francisco,California,Printers,1930_0_32_30
+1930,Borden Printing Co,329 Minna,San Francisco,California,Printers,1930_0_33_31
+1930,Bosqui E L,500 Sansome,San Francisco,California,Printers,1930_0_34_32
+1930,Boyle C W,3 City Hall av,San Francisco,California,Printers,1930_0_35_33
+1930,Bray & Beran,412 Sansome,San Francisco,California,Printers,1930_0_36_34
+1930,Brough H B,447 Sansome,San Francisco,California,Printers,1930_0_37_21
+1930,Brower Marcus & Co,300 Broadway,San Francisco,California,Printers,1930_0_38_35
+1930,Brown Horace C Co,454 Turk,San Francisco,California,Printers,1930_0_39_36
+1930,Brunt Walter N Press,111-121 7th,San Francisco,California,Printers,1930_0_40_37
+1930,Buckley & Curtin,109 Stevenson,San Francisco,California,Printers,1930_0_41_38
+1930,California Press,300 Broadway,San Francisco,California,Printers,1930_0_42_35
+1930,California Printing Co,269 8th,San Francisco,California,Printers,1930_0_43_39
+1930,Colman Printing Co,347 Clay,San Francisco,California,Printers,1930_0_44_40
+1930,Cameron A C,21 Alta,San Francisco,California,Printers,1930_0_45_41
+1930,Canessa Printing Co,708 Montgomery,San Francisco,California,Printers,1930_0_46_42
+1930,Carle H J & Sons,540 Washington,San Francisco,California,Printers,1930_0_47_43
+1930,Carlisle A & Co,251 Bush,San Francisco,California,Printers,1930_0_48_44
+1930,Carlson Rudolph,1271a McAllister,San Francisco,California,Printers,1930_0_49_45
+1930,Carson Press,461 Bush,San Francisco,California,Printers,1930_0_50_10
+1930,Cassidy E G,442 Sansome,San Francisco,California,Printers,1930_0_51_46
+1930,Chase & Rae,548 Castro,San Francisco,California,Printers,1930_0_52_47
+1930,Chinese Youths Publishing Co,751 Clay,San Francisco,California,Printers,1930_0_53_48
+1930,Cities Publishing Co Inc,229 Eddy,San Francisco,California,Printers,1930_0_54_49
+1930,Cloister Press The,249 Eddy,San Francisco,California,Printers,1930_0_55_50
+1930,Cloyd M K,447 Sansome,San Francisco,California,Printers,1930_0_56_21
+1930,Cochran & Roche Printing Co,561 Clay,San Francisco,California,Printers,1930_0_57_51
+1930,Cohen Morris,324 Clay,San Francisco,California,Printers,1930_0_58_52
+1930,Collins & Utt,1173 Mission,San Francisco,California,Printers,1930_0_59_53
+1930,Colonial Press,435 Mission,San Francisco,California,Printers,1930_0_60_54
+1930,Conmy T C,509 Sansome,San Francisco,California,Printers,1930_0_61_55
+1930,Cooke F A,136 McAllister,San Francisco,California,Printers,1930_0_62_56
+1930,Co-Operative Printing Co,1761 Sutter,San Francisco,California,Printers,1930_0_63_57
+1930,Cottle C H,340 Sansome,San Francisco,California,Printers,1930_0_64_58
+1930,Crandall Press Inc,951 Howard,San Francisco,California,Printers,1930_0_65_59
+1930,Crane Printing Co,313 Minna,San Francisco,California,Printers,1930_0_66_60
+1930,Crocker H S Co Inc,"565-571 Market, 242-246 Montgomery, Plant 741 Harrison",San Francisco,California,Printers,1930_0_67_61
+1930,Cummings Engraving & Printing Co,109 Stevenson,San Francisco,California,Printers,1930_0_68_38
+1930,Cummin Olcott,4 Valencia,San Francisco,California,Printers,1930_0_69_62
+1930,Cunningham Press,171 2d,San Francisco,California,Printers,1930_0_70_63
+1930,Dakin Publishing Co,525 Market,San Francisco,California,Printers,1930_0_71_64
+1930,Daly Seeger Co,533 Mission,San Francisco,California,Printers,1930_0_72_65
+1930,Davis H L,32 Mason,San Francisco,California,Printers,1930_0_73_66
+1930,Davis Printing Co,525 Market,San Francisco,California,Printers,1930_0_74_64
+1930,Davis Thos J & Son,223 Davis,San Francisco,California,Printers,1930_0_75_67
+1930,Denkers John,180 Church,San Francisco,California,Printers,1930_0_76_68
+1930,Dennis G M,31 Sacramento,San Francisco,California,Printers,1930_0_77_69
+1930,Dettner's Printing House Inc,835-837 Howard,San Francisco,California,Printers,1930_0_78_70
+1930,Diamond Press,219 Ellis,San Francisco,California,Printers,1930_0_79_71
+1930,Donaldson Printing Co,543 Clay,San Francisco,California,Printers,1930_0_80_72
+1930,Downer W W,953 1/2 McAllister,San Francisco,California,Printers,1930_0_81_73
+1930,Doyle E S,3655 Mission,San Francisco,California,Printers,1930_0_82_74
+1930,Dreyfuss Press The,311 Minna,San Francisco,California,Printers,1930_0_83_75
+1930,Duddy & Kibbee Printing Co,447 Sansome,San Francisco,California,Printers,1930_0_84_21
+1930,Dulfer Alex Printing Co,853 Howard,San Francisco,California,Printers,1930_0_85_76
+1930,Durnell W A,33 Scott,San Francisco,California,Printers,1930_0_86_77
+1930,Eastman & Co,156 2d,San Francisco,California,Printers,1930_0_87_78
+1930,Eureka Press,447 Minna,San Francisco,California,Printers,1930_0_88_79
+1930,Farrar Carter,432 Natoma,San Francisco,California,Printers,1930_0_89_80
+1930,Fischer J A,268 Market,San Francisco,California,Printers,1930_0_90_19
+1930,Foster & Short,342 Howard,San Francisco,California,Printers,1930_0_91_81
+1930,Francis-Valentine Co,174 8th,San Francisco,California,Printers,1930_0_92_82
+1930,Franklin Linotyping Co,509 Sansome,San Francisco,California,Printers,1930_0_93_55
+1930,Fuller E A,281 Turk,San Francisco,California,Printers,1930_0_94_83
+1930,Gabriel E J,1042 Clement,San Francisco,California,Printers,1930_0_95_84
+1930,Gabriel-Meyerfeld,250 Broadway,San Francisco,California,Printers,1930_0_96_85
+1930,Gagliardia Press,1019 Pacific,San Francisco,California,Printers,1930_0_97_86
+1930,Gentry Helen,605 Commercial,San Francisco,California,Printers,1930_0_98_87
+1930,Gilbert H W,1490 Eddy,San Francisco,California,Printers,1930_0_99_88
+1930,Gille Show Print Co,818 Mission,San Francisco,California,Printers,1930_0_100_89
+1930,Gilmartin Co,83 Stevenson,San Francisco,California,Printers,1930_0_101_90
+1930,Goodman F S,995 Market,San Francisco,California,Printers,1930_0_102_91
+1930,Goodman Saml,340 Sansom,San Francisco,California,Printers,1930_0_103_92
+1930,Gould W H,1175 Market,San Francisco,California,Printers,1930_0_104_93
+1930,Graubaum Carl,1082 Church,San Francisco,California,Printers,1930_0_105_94
+1930,Gregory E L,134 Clay,San Francisco,California,Printers,1930_0_106_95
+1930,Grosskopf A W,988 Valencia,San Francisco,California,Printers,1930_0_107_96
+1930,Guaranty Printing & Lithograph Co,963 Harrison,San Francisco,California,Printers,1930_0_108_97
+1930,Guedet Printing Co,360 Kearny,San Francisco,California,Printers,1930_0_109_98
+1930,Guerard Henry,519 Market,San Francisco,California,Printers,1930_0_110_99
+1930,Haight Ralph,1013 Guerrero,San Francisco,California,Printers,1930_0_111_100
+1930,Hall & Fortune,565 Mission,San Francisco,California,Printers,1930_0_112_101
+1930,Halle R H & Co,500 Sansome,San Francisco,California,Printers,1930_0_113_32
+1930,Hamilton Arvella,380 Bush,San Francisco,California,Printers,1930_0_114_102
+1930,Hancock Bros,25 Jessie,San Francisco,California,Printers,1930_0_115_103
+1930,Hannah J P,1037 Mission,San Francisco,California,Printers,1930_0_116_104
+1930,Harris Nat,84 Turk,San Francisco,California,Printers,1930_0_117_105
+1930,Hartle W C,807 Ellis,San Francisco,California,Printers,1930_0_118_106
+1930,Hathaway Press Inc,500 Howard,San Francisco,California,Printers,1930_0_119_22
+1930,Hein & Geertz,32 Commercial,San Francisco,California,Printers,1930_0_120_107
+1930,Herald Publishing Co Inc,1020 Golden Gate av,San Francisco,California,Printers,1930_0_121_108
+1930,Hertz J B,292 Gough,San Francisco,California,Printers,1930_0_122_109
+1930,Herzberg Nathan,3846 Geary,San Francisco,California,Printers,1930_0_123_110
+1930,Hill R R,2188a Sutter,San Francisco,California,Printers,1930_0_124_111
+1930,Holmes S O Co,505 Washington,San Francisco,California,Printers,1930_0_125_112
+1930,Horikawa B S,440 Sansome,San Francisco,California,Printers,1930_0_126_3
+1930,Hughes Printing Co,1718 Clay,San Francisco,California,Printers,1930_0_127_113
+1930,Hurley M J,110 Eureka,San Francisco,California,Printers,1930_0_128_114
+1930,Hutchinson & MacKay,1328 Valencia,San Francisco,California,Printers,1930_0_129_115
+1930,Ikeda Sanaye,1627 Post,San Francisco,California,Printers,1930_0_130_116
+1930,Independent Press Room,300 Broadway,San Francisco,California,Printers,1930_0_131_35
+1930,Ingrim-Rutledge Co,419-423 Montgomery,San Francisco,California,Printers,1930_0_132_117
+1930,Insurance Forms Assn Inc,346 Sansome,San Francisco,California,Printers,1930_0_133_118
+1930,Ioas A C,39 Lick pl,San Francisco,California,Printers,1930_0_134_119
+1930,Jensen Fred,333b Clementina,San Francisco,California,Printers,1930_0_135_120
+1930,Johnck & Seeker,447 Sansome,San Francisco,California,Printers,1930_0_136_21
+1930,Johnson E C,1131 Folsom,San Francisco,California,Printers,1930_0_137_121
+1930,Johnson Laura H,804 Polk,San Francisco,California,Printers,1930_0_138_122
+1930,Kennedy-ten Bosch Co,300 Broadway,San Francisco,California,Printers,1930_0_139_35
+1930,Keystone Printing Co,143 2d,San Francisco,California,Printers,1930_0_140_123
+1930,Kibbee Wallace & Co,156 2d,San Francisco,California,Printers,1930_0_141_78
+1930,Kibbee & White,447 Sansome,San Francisco,California,Printers,1930_0_142_21
+1930,Kitchen John Jr Co,152 Fremont,San Francisco,California,Printers,1930_0_143_124
+1930,Knight-Counihan Co,500 Sansome,San Francisco,California,Printers,1930_0_144_32
+1930,Knight Lawrence,343 Front,San Francisco,California,Printers,1930_0_145_125
+1930,Kohnke Printing Co,686 Sacramento,San Francisco,California,Printers,1930_0_146_126
+1930,Kramer G W,320 6th av,San Francisco,California,Printers,1930_0_147_127
+1930,Kressenberg J F,231 Minna,San Francisco,California,Printers,1930_0_148_128
+1930,Kroehnke Hulda M,320 Market,San Francisco,California,Printers,1930_0_149_129
+1930,Kull A G,1400 8th av,San Francisco,California,Printers,1930_0_150_130
+1930,Lafranchi O J,502 Washington,San Francisco,California,Printers,1930_0_151_131
+1930,Lane & Stapleton,255 Clay,San Francisco,California,Printers,1930_0_152_132
+1930,Lange W J,603 Sansome,San Francisco,California,Printers,1930_0_153_133
+1930,Lanson & Gorfinkel Inc,534 Jackson,San Francisco,California,Printers,1930_0_154_134
+1930,Latham & Swallow,243 Front,San Francisco,California,Printers,1930_0_155_135
+1930,Lauray Julian,215 Leidesdorff,San Francisco,California,Printers,1930_0_156_136
+1930,Lehman Printing & Lith Co,420 4th,San Francisco,California,Printers,1930_0_157_137
+1930,Leisenring C R,7 Front,San Francisco,California,Printers,1930_0_158_138
+1930,Lerner Wm,639 Gough,San Francisco,California,Printers,1930_0_159_139
+1930,Levinson Lafayette,383 4th,San Francisco,California,Printers,1930_0_160_140
+1930,Livchitz Max,33 Belden,San Francisco,California,Printers,1930_0_161_141
+1930,Longshore I H,690 Market,San Francisco,California,Printers,1930_0_162_142
+1930,Lauderdale B M,531 Howard,San Francisco,California,Printers,1930_0_163_143
+1930,Lyon Mary A Mrs,620 6th av,San Francisco,California,Printers,1930_0_164_144
+1930,Lynn T A,442 Sansome,San Francisco,California,Printers,1930_0_165_46
+1930,Macdonald Service Co,433 Sacramento,San Francisco,California,Printers,1930_0_166_145
+1930,Mackey W L,1026 Folsom,San Francisco,California,Printers,1930_0_167_146
+1930,Maloney G E,628 Geary,San Francisco,California,Printers,1930_0_168_147
+1930,Mangeot Chas,917 Jackson,San Francisco,California,Printers,1930_0_169_148
+1930,Marshall J C,485 Pine,San Francisco,California,Printers,1930_0_170_149
+1930,Matsuda K,241 Kearny,San Francisco,California,Printers,1930_0_171_150
+1930,McLaughlin G J,4701 3d,San Francisco,California,Printers,1930_0_172_151
+1930,McNeil Bros Inc,591 Mission,San Francisco,California,Printers,1930_0_173_152
+1930,McNicoll John R Printing Co,215 Leidesdorff,San Francisco,California,Printers,1930_0_174_136
+1930,Menu Printing Co,942 Market,San Francisco,California,Printers,1930_0_175_153
+1930,Metrchants Printing Co,573 Mission,San Francisco,California,Printers,1930_0_176_154
+1930,Mercury Press,944 Howard,San Francisco,California,Printers,1930_0_177_155
+1930,Meschke R H,1527 Pine,San Francisco,California,Printers,1930_0_178_156
+1930,Metropolitan Press,222 Kearny,San Francisco,California,Printers,1930_0_179_157
+1930,Meyers W J,15 Peters av,San Francisco,California,Printers,1930_0_180_158
+1930,Miller-Johnson Printing Co,817-819 Folsom,San Francisco,California,Printers,1930_0_181_159
+1930,Miller M E,535 Sacramento,San Francisco,California,Printers,1930_0_182_160
+1930,Miller & Miller,619 Washington,San Francisco,California,Printers,1930_0_183_161
+1930,Mission Press The,442 Sansome,San Francisco,California,Printers,1930_0_184_46
+1930,Morgan Margaret Mary Co,619 Californiaornia,San Francisco,California,Printers,1930_0_185_162
+1930,Marnell & Co,761 Market,San Francisco,California,Printers,1930_0_186_163
+1930,Morris & Sheridan Inc,343 Front,San Francisco,California,Printers,1930_0_187_125
+1930,Mullany L J,2107 Howard,San Francisco,California,Printers,1930_0_188_164
+1930,Nash J H,447 Sansome,San Francisco,California,Printers,1930_0_189_21
+1930,"Neal, Stratford & Kerr",521 Market,San Francisco,California,Printers,1930_0_190_165
+1930,New General Press,1177 Turk,San Francisco,California,Printers,1930_0_191_166
+1930,Nicoll Alex,45 Ecker,San Francisco,California,Printers,1930_0_192_167
+1930,Nippon Press,461 Bush,San Francisco,California,Printers,1930_0_193_10
+1930,Norton Printing Co,5715 Geary,San Francisco,California,Printers,1930_0_194_168
+1930,Novelty Printing Co,500 Howard,San Francisco,California,Printers,1930_0_195_22
+1930,Nye H W,988 Oak,San Francisco,California,Printers,1930_0_196_169
+1930,Ogden Printing Co,251 4th,San Francisco,California,Printers,1930_0_197_170
+1930,Oka S,1738 Post,San Francisco,California,Printers,1930_0_198_171
+1930,Oliva Gaetano,317 Columbus av,San Francisco,California,Printers,1930_0_199_172
+1930,Orozco R J,165 Jessie,San Francisco,California,Printers,1930_0_200_173
+1930,Osborne Printing Co,30 Pine,San Francisco,California,Printers,1930_0_201_174
+1930,Ott Bros,446 Tehama,San Francisco,California,Printers,1930_0_202_175
+1930,Out West Printing Co,340 Sansom,San Francisco,California,Printers,1930_0_203_92
+1930,Owl Printing Co,215 Leidesdorff,San Francisco,California,Printers,1930_0_204_136
+1930,Pacific Gravure Co,325 Minna,San Francisco,California,Printers,1930_0_205_176
+1930,Pacific Press,224 McAllister,San Francisco,California,Printers,1930_0_206_177
+1930,Parker Printing Co,523 Clay,San Francisco,California,Printers,1930_0_207_26
+1930,Paterson Pacific Parchmont Co,68 Rincon,San Francisco,California,Printers,1930_0_208_178
+1930,Patrick & Co,560 Market,San Francisco,California,Printers,1930_0_209_179
+1930,Patterson Oliver H Inc,440 Sansome,San Francisco,California,Printers,1930_0_210_3
+1930,Periodical Pressroom,447 Sansome,San Francisco,California,Printers,1930_0_211_21
+1930,Perlman Henry,44 Natoma,San Francisco,California,Printers,1930_0_212_180
+1930,Pernau-Walsh Printing Co,753 Market,San Francisco,California,Printers,1930_0_213_181
+1930,Personal Stationary Co,156 2d,San Francisco,California,Printers,1930_0_214_78
+1930,Pesce Frank,1552 Stockton,San Francisco,California,Printers,1930_0_215_182
+1930,Pladwell Ray,222 Kearny,San Francisco,California,Printers,1930_0_216_157
+1930,Phillips & Van Orden Co,"231 1st, 511 Howard",San Francisco,California,Printers,1930_0_217_183
+1930,Pollak V F,509 Sansome,San Francisco,California,Printers,1930_0_218_55
+1930,Porter W J,1169 Valencia,San Francisco,California,Printers,1930_0_219_184
+1930,Prest O Press,1216 Folsom,San Francisco,California,Printers,1930_0_220_185
+1930,Printing Corporation The,1030 Folsom,San Francisco,California,Printers,1930_0_221_186
+1930,Program Shop,929 Irving,San Francisco,California,Printers,1930_0_222_187
+1930,Progress Printing Co,500 Howard,San Francisco,California,Printers,1930_0_223_22
+1930,Quality Printing Co,583 Market,San Francisco,California,Printers,1930_0_224_188
+1930,Rae J F,3384 16th,San Francisco,California,Printers,1930_0_225_189
+1930,Rapid Service Press Inc,41 Drumm,San Francisco,California,Printers,1930_0_226_190
+1930,Recorder Printing & Publishing Co The,"337 Bnsh, 460 4th",San Francisco,California,Printers,1930_0_227_191
+1930,Reeves Publishing Co,447 Sansome,San Francisco,California,Printers,1930_0_228_21
+1930,Reuter Bros,529 Valencia,San Francisco,California,Printers,1930_0_229_192
+1930,Rice H H,2192 Sutter,San Francisco,California,Printers,1930_0_230_193
+1930,Riteway Printing Co,343 Front,San Francisco,California,Printers,1930_0_231_125
+1930,Roche G H,561 Clay,San Francisco,California,Printers,1930_0_232_51
+1930,Roesch Louis Co,1886 Mission,San Francisco,California,Printers,1930_0_233_194
+1930,Rosemont A L,21 Rosemont pl,San Francisco,California,Printers,1930_0_234_195
+1930,Rossi Printing Co,347 Clay,San Francisco,California,Printers,1930_0_235_40
+1930,Rotagravure Inc,450 4th,San Francisco,California,Printers,1930_0_236_196
+1930,Roycroft Press,461 Bush,San Francisco,California,Printers,1930_0_237_10
+1930,Rubio J S,1448 Mason,San Francisco,California,Printers,1930_0_238_197
+1930,Saldal C O,461 Bush,San Francisco,California,Printers,1930_0_239_10
+1930,Salomon M I,315 Hayes,San Francisco,California,Printers,1930_0_240_198
+1930,Samuel S M,1545 Mission,San Francisco,California,Printers,1930_0_241_199
+1930,San Francisco Composition Co,509 Sansome,San Francisco,California,Printers,1930_0_242_55
+1930,Sanders David,942 Market,San Francisco,California,Printers,1930_0_243_153
+1930,Sanitas Printing Co,309 Commercial,San Francisco,California,Printers,1930_0_244_200
+1930,Sapir M H,165 Jessie,San Francisco,California,Printers,1930_0_245_173
+1930,Sarris E A,1021a Guerrero,San Francisco,California,Printers,1930_0_246_201
+1930,Scamman P F,90 Mary,San Francisco,California,Printers,1930_0_247_202
+1930,Schmidt Lithograph Co,461-499 2d,San Francisco,California,Printers,1930_0_248_203
+1930,Selectasine Patents Co,235 Montgomery,San Francisco,California,Printers,1930_0_249_204
+1930,Sequoia Press,320 Market,San Francisco,California,Printers,1930_0_250_129
+1930,Service Printing Co,535 Clay,San Francisco,California,Printers,1930_0_251_205
+1930,Shanly Jas M Co,573 Mission,San Francisco,California,Printers,1930_0_252_154
+1930,Shannon-Conmy Printing Co,509 Sansome,San Francisco,California,Printers,1930_0_253_55
+1930,Shine W A & Co,528 Washington,San Francisco,California,Printers,1930_0_254_206
+1930,Simplex Printing Co,136 Pine,San Francisco,California,Printers,1930_0_255_207
+1930,Simpson & Doeller Co,681 Market,San Francisco,California,Printers,1930_0_256_208
+1930,Smith G C,1381 Sutter,San Francisco,California,Printers,1930_0_257_209
+1930,Southern Press,349 Haight,San Francisco,California,Printers,1930_0_258_210
+1930,Spooner E A,45 Ecker,San Francisco,California,Printers,1930_0_259_167
+1930,Stark-Rath Printing & Publishing Co,547 Mission,San Francisco,California,Printers,1930_0_260_211
+1930,Stockwitz G J,1760 Geary,San Francisco,California,Printers,1930_0_261_212
+1930,Stone E E,7 4th,San Francisco,California,Printers,1930_0_262_213
+1930,Stover & Wilson,348 Sacramento,San Francisco,California,Printers,1930_0_263_214
+1930,Sullivan J C,622 Shrader,San Francisco,California,Printers,1930_0_264_215
+1930,Sunset Press,1045 Sansome,San Francisco,California,Printers,1930_0_265_216
+1930,Superior Printing Co,259 Minna,San Francisco,California,Printers,1930_0_266_217
+1930,Takahashi K,1824 Post,San Francisco,California,Printers,1930_0_267_218
+1930,Taylor & Taylor,404 Mission,San Francisco,California,Printers,1930_0_268_219
+1930,Telegraph Press,71 Turk,San Francisco,California,Printers,1930_0_269_220
+1930,Thompson J L,531 Jessie,San Francisco,California,Printers,1930_0_270_221
+1930,Thrifty Printers,342 Eddy,San Francisco,California,Printers,1930_0_271_222
+1930,Tokai Printing Co,1824a Post,San Francisco,California,Printers,1930_0_272_223
+1930,Tooker Printing Co,156 2d,San Francisco,California,Printers,1930_0_273_78
+1930,Trader Pressroom The,447 Sansome,San Francisco,California,Printers,1930_0_274_21
+1930,Van Cott W S & Co,445 Sacramento,San Francisco,California,Printers,1930_0_275_224
+1930,Vandeboss J L,42 2d,San Francisco,California,Printers,1930_0_276_225
+1930,Velvetone Poster Co,67 Main,San Francisco,California,Printers,1930_0_277_226
+1930,"Verleger & Guscetti, Printers, Bookbinders, Paper Ruling",558 Front,San Francisco,California,Printers,1930_0_278_227
+1930,Von Kronsky W H E,540 Valencia,San Francisco,California,Printers,1930_0_279_228
+1930,Wachter E E,525 Eddy,San Francisco,California,Printers,1930_0_280_229
+1930,Wale Printing Co,444 Sansome,San Francisco,California,Printers,1930_0_281_230
+1930,Waters John F,163 Sutter,San Francisco,California,Printers,1930_0_282_231
+1930,Watson W A,442 Sansome,San Francisco,California,Printers,1930_0_283_46
+1930,Weiss Printing Co,568 Clay,San Francisco,California,Printers,1930_0_284_232
+1930,Western Newspaper Union,500 Howard,San Francisco,California,Printers,1930_0_285_22
+1930,Western New Press,523 Clay,San Francisco,California,Printers,1930_0_286_26
+1930,Wihr J M,103 Main,San Francisco,California,Printers,1930_0_287_233
+1930,Wilcox & Co,320 1st,San Francisco,California,Printers,1930_0_288_234
+1930,Willats Bosworth,915 Folsom,San Francisco,California,Printers,1930_0_289_235
+1930,Williams Printing Co,300 Broadway,San Francisco,California,Printers,1930_0_290_35
+1930,Wilson C L,215 Leidesdorff,San Francisco,California,Printers,1930_0_291_136
+1930,Windsor Press,461 Bush,San Francisco,California,Printers,1930_0_292_10
+1930,Winoker Herman,402 Market,San Francisco,California,Printers,1930_0_293_236
+1930,Wolfe L G Co,134 Fremont,San Francisco,California,Printers,1930_0_294_237
+1930,Wolff Isaac,1872 Post,San Francisco,California,Printers,1930_0_295_238
+1930,Acme Code Co,311 California,San Francisco,California,Publishers,1930_1_296_239
+1930,Allyn & Bacon,560 Mission,San Francisco,California,Publishers,1930_1_297_240
+1930,American Book Co,121 2d,San Francisco,California,Publishers,1930_1_298_241
+1930,American Fashion Co,560 Mission,San Francisco,California,Publishers,1930_1_299_240
+1930,Argonaut Publishing Co,369 Pine,San Francisco,California,Publishers,1930_1_300_242
+1930,Associated Farm Papers,55 New Montgomery,San Francisco,California,Publishers,1930_1_301_243
+1930,Associated Publishers Ltd,235 Montgomery,San Francisco,California,Publishers,1930_1_302_204
+1930,Bancroft-Whitney Co (Law Books),200-213 McAllister,San Francisco,California,Publishers,1930_1_303_244
+1930,Block W F Merchandising Control Service,525 Market,San Francisco,California,Publishers,1930_1_304_64
+1930,Broadcast Weekly Publishing Co,821 Market,San Francisco,California,Publishers,1930_1_305_245
+1930,Butterick Publishing Co,582 Market,San Francisco,California,Publishers,1930_1_306_246
+1930,Camera Craft Publishing Co,703 Market,San Francisco,California,Publishers,1930_1_307_247
+1930,Chinese Times Publishing Co,119 Waverly pl,San Francisco,California,Publishers,1930_1_308_248
+1930,Christian Science Committee on Publication,166 Geary,San Francisco,California,Publishers,1930_1_309_249
+1930,Chronicle Publishing Co,Mission sw cor 5th,San Francisco,California,Publishers,1930_1_310_250
+1930,Coast Publishing Co,576 Sacramento,San Francisco,California,Publishers,1930_1_311_251
+1930,Cohn M C,461 Market,San Francisco,California,Publishers,1930_1_312_252
+1930,Collier P F & Son Distributing Corp,731 Market,San Francisco,California,Publishers,1930_1_313_253
+1930,Commercial News Publishing Co,330 Sansome,San Francisco,California,Publishers,1930_1_314_254
+1930,Community News Publishing Co,1419 Ocean av,San Francisco,California,Publishers,1930_1_315_255
+1930,Cox Coleman,681 Market,San Francisco,California,Publishers,1930_1_316_208
+1930,Crowell Publishing Co,235 Montgomery,San Francisco,California,Publishers,1930_1_317_204
+1930,Current Price Bureau,55 New Montgomery,San Francisco,California,Publishers,1930_1_318_243
+1930,Curtis Publishing Co,1 Montgomery,San Francisco,California,Publishers,1930_1_319_256
+1930,Danner Publishing Co,224 7th,San Francisco,California,Publishers,1930_1_320_257
+1930,Dodd Mead & Co Inc,821 Market,San Francisco,California,Publishers,1930_1_321_245
+1930,Doub & Co,717 Market,San Francisco,California,Publishers,1930_1_322_258
+1930,"Dow, Jones & Co, LTD",415 Bush,San Francisco,California,Publishers,1930_1_323_259
+1930,Educators Assn,58 Sutter,San Francisco,California,Publishers,1930_1_324_260
+1930,Enterprise Newspaper Co,519 California,San Francisco,California,Publishers,1930_1_325_261
+1930,Excella Corp,560 Mission,San Francisco,California,Publishers,1930_1_326_240
+1930,Federal Publishing Co,544 Market,San Francisco,California,Publishers,1930_1_327_262
+1930,Fitch Publishing Co,519 California,San Francisco,California,Publishers,1930_1_328_261
+1930,Ford Parsons Co,55 New Montgomery,San Francisco,California,Publishers,1930_1_329_243
+1930,Frentrup Ludwig,785 Market,San Francisco,California,Publishers,1930_1_330_263
+1930,Ginn & Co,45 2d,San Francisco,California,Publishers,1930_1_331_264
+1930,Gregg Publishing Co,760 Market,San Francisco,California,Publishers,1930_1_332_265
+1930,Grolier Society The,278 Post,San Francisco,California,Publishers,1930_1_333_266
+1930,Guide Publishing Co The,625 Californiaornia,San Francisco,California,Publishers,1930_1_334_267
+1930,Handy Filler Service,235 Montgomery,San Francisco,California,Publishers,1930_1_335_204
+1930,Harper & Bros,215 Market,San Francisco,California,Publishers,1930_1_336_268
+1930,Hearst Publications Inc,1 Montgomery,San Francisco,California,Publishers,1930_1_337_256
+1930,Heath D C & Co,182 2d,San Francisco,California,Publishers,1930_1_338_269
+1930,Holt Henry & Co,148 New Montgomery,San Francisco,California,Publishers,1930_1_339_270
+1930,Home Stretch Publishing Co,760 Market,San Francisco,California,Publishers,1930_1_340_265
+1930,Keeler Irvin,235 Montgomery,San Francisco,California,Publishers,1930_1_341_204
+1930,Keystone Publishing Co,564 Market,San Francisco,California,Publishers,1930_1_342_271
+1930,Laidlow Bros,133 1st,San Francisco,California,Publishers,1930_1_343_272
+1930,Lamar & Whitmore,821 Market,San Francisco,California,Publishers,1930_1_344_245
+1930,Lane Publishing Co,1045 Sansome,San Francisco,California,Publishers,1930_1_345_216
+1930,L'Italia Press Co,118 Columbus av,San Francisco,California,Publishers,1930_1_346_273
+1930,MacMillan Co,350 Mission,San Francisco,California,Publishers,1930_1_347_274
+1930,Manchester G P,109 Stevenson,San Francisco,California,Publishers,1930_1_348_38
+1930,Marriott F A,268 Market,San Francisco,California,Publishers,1930_1_349_19
+1930,Masonic Periodicals Corp,1161 Market,San Francisco,California,Publishers,1930_1_350_275
+1930,Masonic Publishers Syndicate,1161 Market,San Francisco,California,Publishers,1930_1_351_275
+1930,Masonic World Publishing Co,785 Market,San Francisco,California,Publishers,1930_1_352_263
+1930,McCall Co,948 Market,San Francisco,California,Publishers,1930_1_353_276
+1930,McCamman W J,1202 Hearst Bldg,San Francisco,California,Publishers,1930_1_354_277
+1930,McCord Company,138 4th,San Francisco,California,Publishers,1930_1_355_278
+1930,McDonald-Fitch Co,703 Market,San Francisco,California,Publishers,1930_1_356_247
+1930,Methodist Episcopal Church South Publishing House,821 Market,San Francisco,California,Publishers,1930_1_357_245
+1930,Meredith Publishing Co,235 Montgomery,San Francisco,California,Publishers,1930_1_358_204
+1930,Motor Stage Guide Inc,251 Kearny,San Francisco,California,Publishers,1930_1_359_279
+1930,National Herald Publishing Co,1020 Golden Gate av,San Francisco,California,Publishers,1930_1_360_108
+1930,New York News Bureau Assn,235 Montgomery,San Francisco,California,Publishers,1930_1_361_204
+1930,Newspaper Promotion Features Inc,235 Montgomery,San Francisco,California,Publishers,1930_1_362_204
+1930,Organized Labor Publishing Co,1122 Mission,San Francisco,California,Publishers,1930_1_363_18
+1930,Owen F A Publishing Co,552 Mission,San Francisco,California,Publishers,1930_1_364_280
+1930,Pacific Coast Independent Exhibitor,25 Taylor,San Francisco,California,Publishers,1930_1_365_281
+1930,Pacific Financial Publications Inc,235 Montgomery,San Francisco,California,Publishers,1930_1_366_204
+1930,Pacific Freight Tariff Bureau,400 Sansome,San Francisco,California,Publishers,1930_1_367_282
+1930,Pacific Publishing Corp,49 Geary,San Francisco,California,Publishers,1930_1_368_283
+1930,Pacific Radio Publishing Co,821 Market,San Francisco,California,Publishers,1930_1_369_245
+1930,Pacific Rural Press,560 Howard,San Francisco,California,Publishers,1930_1_370_284
+1930,Pacific Shipper Inc,311 Californiaornia,San Francisco,California,Publishers,1930_1_371_285
+1930,Pacific Sportsman Inc,116 New Montgomery,San Francisco,California,Publishers,1930_1_372_286
+1930,Pacific Underwriter Pub Co,105 Montgomery,San Francisco,California,Publishers,1930_1_373_287
+1930,Parents Publishing Assn Inc,995 Market,San Francisco,California,Publishers,1930_1_374_91
+1930,Periodical Publishers Service Bureau,821 Market,San Francisco,California,Publishers,1930_1_375_245
+1930,Pictorial Review Co,560 Mission,San Francisco,California,Publishers,1930_1_376_240
+1930,Polk R L & Co of California,604 Mission,San Francisco,California,Publishers,1930_1_377_288
+1930,Poor's Publishing Co,111 Sutter,San Francisco,California,Publishers,1930_1_378_289
+1930,Quarrie W F & Co,Hearst Bldg,San Francisco,California,Publishers,1930_1_379_290
+1930,Recorder Printing & Publishing Co The,"460 4th, 337 Bush",San Francisco,California,Publishers,1930_1_227_291
+1930,Ross J S Publishing Co,785 Market,San Francisco,California,Publishers,1930_1_380_263
+1930,Row Peterson & Co,149 New Montgomery,San Francisco,California,Publishers,1930_1_381_292
+1930,Scott Foresman & Co,149 New Montgomery,San Francisco,California,Publishers,1930_1_382_292
+1930,Scribner's Chas Sons,165 Post,San Francisco,California,Publishers,1930_1_383_293
+1930,Shannon-Conmy Printing Co,509 Sansome,San Francisco,California,Publishers,1930_1_253_55
+1930,Shuman Geo L & Co,681 Market,San Francisco,California,Publishers,1930_1_384_208
+1930,Silver Burdett & Co,149 New Montgomery,San Francisco,California,Publishers,1930_1_385_292
+1930,Simmons-Boardman Pub Co,215 Market,San Francisco,California,Publishers,1930_1_386_268
+1930,Sisenrigwai Press,1752a Sutter,San Francisco,California,Publishers,1930_1_387_294
+1930,South Moulton Co,519 California,San Francisco,California,Publishers,1930_1_388_261
+1930,Southwestern Publishing Co,526 Mission,San Francisco,California,Publishers,1930_1_389_295
+1930,Sunset Press,1045 Sansome,San Francisco,California,Publishers,1930_1_265_216
+1930,Thomas Publishing Co,465 California,San Francisco,California,Publishers,1930_1_390_296
+1930,Trade Publishing Co,619 California,San Francisco,California,Publishers,1930_1_391_297
+1930,Wagner Harr Publishing Co,609 Mission,San Francisco,California,Publishers,1930_1_392_298
+1930,Walker's Manual Inc,576 Sacramento,San Francisco,California,Publishers,1930_1_393_251
+1930,West Coast Publishing Co,253 Church,San Francisco,California,Publishers,1930_1_394_299
+1930,Western Distributing Co,821 Market,San Francisco,California,Publishers,1930_1_395_245
+1930,Western Sports Publishing Co,620 Market,San Francisco,California,Publishers,1930_1_396_300
+1930,Western Trade Journals Inc,369 Pine,San Francisco,California,Publishers,1930_1_397_242
+1930,Wheeler Publishing Co,315 Montgomery,San Francisco,California,Publishers,1930_1_398_301
+1930,Who's Who Publishing Co,315 Montgomery,San Francisco,California,Publishers,1930_1_399_301
+1930,Wise Wm H & Co,995 Market,San Francisco,California,Publishers,1930_1_400_91
+1930,World Book Co,149 New Montgomery,San Francisco,California,Publishers,1930_1_401_292
